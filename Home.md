@@ -1,0 +1,1 @@
+![](https://ashbash1987.github.io/ktanemod-semaphore/Manual/)
